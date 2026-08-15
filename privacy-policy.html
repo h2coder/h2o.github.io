@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xwardrobe Privacy Policy: local profile storage, photo processing, AI providers, retention, deletion, and consent choices.">
+  <link rel="canonical" href="https://h2coder.github.io/privacy-policy.html">
+  <title>Xwardrobe Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #241d1a;
+      --muted: #6f625b;
+      --paper: #fffaf5;
+      --card: #ffffff;
+      --accent: #a85f42;
+      --line: #eadfd6;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #fffaf5 0%, #f5eee7 100%);
+      color: var(--ink);
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 64px 0 80px;
+    }
+    header { margin-bottom: 36px; }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    h1, h2 { line-height: 1.2; }
+    h1 { font-size: clamp(2.2rem, 8vw, 4.2rem); margin: 10px 0 14px; }
+    h2 { font-size: 1.45rem; margin: 34px 0 10px; }
+    p { margin: 0 0 14px; }
+    .updated { color: var(--muted); margin-bottom: 0; }
+    article {
+      background: color-mix(in srgb, var(--card) 92%, transparent);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: clamp(22px, 5vw, 42px);
+      box-shadow: 0 18px 50px rgba(75, 48, 31, .08);
+    }
+    ul { padding-left: 22px; }
+    li { margin: 8px 0; }
+    a { color: var(--accent); font-weight: 700; }
+    footer { color: var(--muted); font-size: .92rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Xwardrobe</div>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: August 15, 2026</p>
+    </header>
+
+    <article>
+      <p>Xwardrobe is a wardrobe organizer and AI-assisted styling app. This policy explains what information the app handles, where it is stored, when it is sent to third parties, and the choices available to you.</p>
+
+      <h2>Information stored on your device</h2>
+      <p>Xwardrobe does not require an account. Profile information such as your gender selection, birthday, bio, avatar, and cover image is stored locally on your device. Wardrobe items, imported item photos, outfit logs, and planner conversation history are also stored in the app's local data store or app support storage. These values are used to show your wardrobe and personalize the app.</p>
+      <p>Xwardrobe does not sell your personal information. The app does not use your profile or wardrobe data for advertising.</p>
+
+      <h2>Photo processing</h2>
+      <p>When you capture or choose a photo, Xwardrobe may resize and compress it on-device before saving it with the related wardrobe item or profile field. A photo is sent outside the device only when you choose an AI-assisted feature, such as recognizing an item, filling in item details, or asking the stylist for help. The request can include the selected photo, your prompt, and relevant wardrobe or outfit metadata.</p>
+
+      <h2>Third-party AI providers</h2>
+      <p>AI requests are sent to the provider and model configured for the app, using an OpenAI-compatible endpoint. The configured provider may be Kimi, DeepSeek, ModelScope, OpenAI, or another provider selected by the app operator. The exact provider can change. Provider configuration and credentials are delivered through the app's CloudKit configuration; your profile and wardrobe records are not stored in that configuration.</p>
+      <p>Before the first AI request, Xwardrobe shows a data-sharing notice and requires your affirmative consent. Providers receive and process the data in the request under their own privacy policies and retention practices. Xwardrobe cannot control or delete copies retained by a provider. Review the provider's policy before consenting.</p>
+
+      <h2>Retention and deletion</h2>
+      <p>Xwardrobe keeps local profile, wardrobe, outfit, and planner data until you edit or delete it, or until the app is removed and its local container is deleted by the operating system. Delete wardrobe items and outfit records using the app's available delete controls; clear profile fields from Profile → Soul. Planner history may remain until it is removed using the available history controls or the app is deleted. Cached diagnostic logs are stored in the app cache and may be removed by the operating system.</p>
+      <p>Deleting local data does not recall a request already sent to an AI provider. Provider-side retention is governed by that provider's policy. If you need help with a request about provider-side data, use the contact or privacy process offered by the provider.</p>
+
+      <h2>Consent and revocation</h2>
+      <p>You can decline the AI data-sharing notice; AI requests will not be sent without consent. To revoke consent for future requests, open Profile → Settings → AI data sharing and choose Revoke. Revocation removes the app's local consent flag and prevents future requests until you consent again. It cannot undo processing that already occurred or remove data retained by a third-party provider.</p>
+
+      <h2>Permissions and network access</h2>
+      <p>The app may request photo-library or camera access so you can import wardrobe photos. It uses network access for AI requests, provider configuration, and remote image URLs when a wardrobe item uses one. You can deny or later change these permissions in iOS Settings.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy when the app's data practices change. The effective date above will show when the current version was published.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy questions or requests, open an issue in the <a href="https://github.com/h2coder/Xwardrobe">Xwardrobe GitHub repository</a>. Do not include sensitive personal information in a public issue.</p>
+    </article>
+
+    <footer>
+      This page is the privacy-policy URL for Xwardrobe App Store metadata and the in-app Profile → Settings link.
+    </footer>
+  </main>
+</body>
+</html>
